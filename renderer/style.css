@@ -19,6 +19,12 @@ body {
   margin-bottom: 10px;
 }
 
+.add-title-card-img {
+  width: 200px; 
+  margin-top: 40px; 
+  margin-bottom: 10px;
+}
+
 .mp3-wrapper {
   padding-top: 12px;
   position: relative;
@@ -120,13 +126,62 @@ body {
   border: none;
   cursor: pointer;
   border: none;
+  margin-top: 18px;
+}
+
+.addBtn{
+  margin-left: 20px;
+}
+
+.deleteBtn{
+  margin-top: 10px;
+  margin-right: 38px;
+  padding-bottom: 0%;
+}
+
+#songList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
 }
 
 ul { 
     list-style: none; 
     padding: 0; 
+    margin-left: 38px;
+    font-size: 1.2rem;
+    margin-top: 40px;
 }
 
 .container{
-  margin-top: 20%;
+  margin-top: 40px;
+}
+
+#songForm{
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+}
+
+#songName {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid #f3ffc8; 
+  border-radius: 20px;      
+  outline: none;
+  background-color: #d8ede2; 
+  color: #333;
+  transition: all 0.2s ease;
+  width: 220px;           
+}
+
+#songName::placeholder {
+  color: #69b565; 
+}
+
+#songName:focus {
+  border-color: #d9f4d4;   
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(255, 175, 204, 0.5);
 }
