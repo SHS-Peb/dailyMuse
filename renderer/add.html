@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Songs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="title-bar">
+  <div class="drag-region"></div>
+  <div class="window-buttons">
+    <img class="minBtn" src="../assets/minBtn.png" alt="Minimize">
+    <img class="closeBtn" src="../assets/xBtn.png" alt="Close">
+  </div>
+</div>
+  
+  <section class="container">
+  <form id="songForm">
+    <label>Song Name:
+      <input type="text" id="songName" required />
+    </label><br>
+    <button class="addBtn" type="submit"><img src="../assets/addBtn.PNG" alt="Add Button"></button>
+  </form>
+
+  <h3>Your Songs</h3>
+  <ul id="songList"></ul>
+
+  <button class="backBtn" onclick="window.location.href='index.html'"><img src="../assets/backBtn.PNG" alt="Back Button"></button>
+  </section>
+  <script src="add.js"></script>
+</body>
+</html>
+
